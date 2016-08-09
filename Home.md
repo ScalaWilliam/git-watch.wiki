@@ -15,3 +15,12 @@ How to deploy from GitHub to Firebase automatically.
 
 ### Automatic hooking to projects
 Via GitHub log-in
+
+# Core use case: Continuous Deployment
+
+Deployment to static instances. None of this microcloudservice nonsense.
+
+## Deployment of a simple Play service
+
+## Deployment in Green-Blue fashion
+
