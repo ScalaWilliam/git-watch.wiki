@@ -24,3 +24,4 @@ Deployment to static instances. None of this microcloudservice nonsense.
 
 ## Deployment in Green-Blue fashion
 
+## Deployment of PHP or other static generated into Firebase
